@@ -1,0 +1,57 @@
+*{
+    margin :0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height:1.6;/*used to in mobile phone to do something check that out Tumi*/
+    background-color:white;
+    
+    color:black;
+}
+a{
+    text-decoration:none;
+    color:inherit;
+
+}
+.wrapper{
+    width:mi(1000px,92);/*adjust the screen of your device */
+    margin:0 auto;
+    padding:20px 0;
+}
+header{
+    background:white;
+    border-bottom:1px solid white ;
+    position :sticky;
+    top:0;
+    z-index:10;
+}
+.nav-bar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:14px 0;
+    gap:16px;
+}
+.logo{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size:20px;
+    letter-spacing:0.5px;
+}
+nav a{
+    padding:8px 10px;
+    border-radius:8px;
+    transition:0.2s
+}
+
+nav a:hover{
+    background:whitesmoke;
+}
+.cta{
+    background:blue;
+    color:white;
+   
+}
+
